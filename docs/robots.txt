@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bader-aloqily.github.io/memory-widget/sitemap.xml

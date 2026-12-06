@@ -1,0 +1,9 @@
+# Memory Widget
+
+> Memory Widget is a free, open-source (MIT) macOS menu bar app that shows RAM usage, the kernel's memory pressure, swap in use and the apps using the most memory, in plain language. It answers "is my Mac slow because it's out of memory?" with a green, yellow or red status. macOS 13+, Apple silicon and Intel, about 30 MB, no permissions or network access.
+
+## Pages
+
+- [Memory Widget home](https://bader-aloqily.github.io/memory-widget/): what it shows, a real example, FAQ (why a Mac is slow, memory pressure, swap, iStat Menus alternative)
+- [GitHub repository](https://github.com/Bader-Aloqily/memory-widget): source code (one Swift file), README, install and build steps
+- [Latest release](https://github.com/Bader-Aloqily/memory-widget/releases/latest): MemoryWidget.zip, a universal macOS app
